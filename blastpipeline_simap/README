@@ -1,0 +1,30 @@
+This tar file contains a set of scripts and the directory structure
+necessary for blasting a set of fasta files in an indir against SIMAP 
+(or any other blastdb) in the blastdb file (located in this directory)
+using PBSPro as the distributive computing software.
+
+To use you must:
+
+1.  Update the blastdbs file with the directories and names of blastable
+    databases you want to run your fasta files against.
+2.  Update the BlastPipeline.sh script with the directories where your input
+    files reside and where you want the output written.
+
+To run:
+
+./BlastPipeline.sh
+
+
+*  note this particular set of code contains a reference to a file of
+   simap sequences that are from uncultured organisms.  This is referenced in
+   the parse_blast2.pl file.  Please update this or remove if not necessary.
+
+   to create the uncultured file, you will want to search for any SIMAP
+   sequences that contain the word "uncultured" in the version of SIMAP
+   you are using.
+   The version of the file we used is in the scripts directory
+   and is called: uncultured_simap_ids.
+
+Bonnie Hurwitz
+bhurwitz@email.arizona.edu
+

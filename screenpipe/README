@@ -1,0 +1,23 @@
+To run this pipeline:
+
+1.  Change the date in ScreenPipeline.sh to be the same date as the
+    raw sff file directory.
+    If the raw dir is:
+    /rsgrps1/mbsulli/bioinfo/data/raw/20101101
+    This dir should be: 
+    /rsgrps1/mbsulli/bioinfo/data/processed/20101101 
+
+2.  Be sure the tag.fa file is updated to contain the tags you
+    are expecting in your sff files.
+    If there are no tags, then comment out the tag finding step in
+    ScreenPipeline.sh
+
+3. Run the pipeline like so:
+   ./ScreenPipeline.sh
+
+4. When the run is finished check all error files in pbserr.  They should
+   be zero length.  Also check to make sure you have all of the files you
+   expect in the directory structure. 
+
+5. Check the stats file in the stats dir to make sure the numbers seem
+   appropriate.

@@ -1,0 +1,28 @@
+This directory contains a pipeline for running iterative assembly via velvet
+and uses a binning strategy described in Hurwitz et al 2012: 
+
+The Pacific Ocean Virome (POV): 
+A marine viral metagenomic dataset and associated protein clusters 
+for quantitative viral ecology
+
+The pipeline also finds ORFs using prodigal in metagenomic mode (on assembled
+contigs as well as reads).  The resuting ORFs are systematically renamed 
+and then redundant ORFs are removed.
+
+##  1 - Assemble the sequences by sample for the 454 data (using velvet)
+##  2 - Call ORFs using prodigal on assembly
+##  3 - Call ORFs using prodigal on reads
+##  4 - rename ORFs systematically
+##  5 - Cluster all ORFs within this set for the blastdbs (cdhit)
+
+To use you must:
+
+1.  Update the ORFPipeline.sh script with the directories where your input
+    files reside and where you want the output written.
+
+To run:
+
+./ORFPipeline.sh
+
+
+

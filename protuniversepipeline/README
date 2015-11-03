@@ -1,0 +1,16 @@
+##  This pipeline runs protein clustering using cdhit
+##  And does the following:
+##  1 - rename ORFs systematically 
+##  2 - Cluster all ORFs within this set against current prot universe 
+##  3 - self cluster any ORFs that are not part of the old prot universe
+
+
+to use:
+adjust paths in ProtUniversePipeline.sh to point to your directories
+and software install of cdhit
+
+to run:
+
+./ProtUniversePipeline.sh
+
+
